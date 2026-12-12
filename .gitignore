@@ -1,6 +1,7 @@
 # Runtime state
 usage-cache.json
 usage-cache.refresh
+usage-cache.json.tmp
 
 # Logs
 *.log
